@@ -1,0 +1,199 @@
+.product-list {
+    float:left;
+    width:100%;
+    margin:50px 0px;
+    padding: 50px 0px;
+    background-color: #F3F4F6;
+}
+
+.pl-top {
+    float:left;
+    width:100%
+}
+
+.pl-left {
+    float:left;
+    width:50%;
+}
+
+.pl-left h2 {
+    font-size: 35px;
+    font-weight: 700;
+    margin: 0px;
+    text-align: left;
+    padding-left: 20px;
+}
+
+.pl-right {
+    float:left;
+    width:50%;
+}
+
+.pl-right ul {
+    display: flex;
+    list-style-type: none;
+    margin: 0px;
+    padding-left: 40px;
+}
+
+.pl-right ul li{
+    padding: 0px 12px;
+}
+
+.pl-right ul li button{
+    font-size: 18px;
+    font-weight: 600;
+    background-color: white;
+    border-radius: 20px;
+    padding: 5px 20px;
+    border: 1px solid white;
+}
+
+.pl-right ul li button:hover {
+    background-color:#629D09;
+    color:white;
+}
+
+.pl-content {
+    float:left;
+    width:100%;
+    margin:50px 0px;
+    padding-left: 50px;
+}
+
+.card1 {
+    float:left;
+    width:25%;
+    margin-bottom: 15px;
+}
+
+.card-img:hover {
+    zoom: normal;
+}
+
+.card-body {
+    text-align: left;
+}
+
+.card-title{
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.card-text p {
+    font-size: 14px;
+}
+
+.card-text p span {
+    font-size: 18px;
+    font-weight: 500;
+    color:red;
+}
+
+.card-button {
+    font-size: 16px;
+    font-weight: 500;
+    border:1px solid #629D09;
+    color:#629D09;
+    background-color: white;
+    border-radius: 5px;
+    padding:5px 8px;
+}
+
+.card-button:hover {
+    color:white;
+    background-color: #629D09;
+}
+
+.card-bottom {
+    float:left;
+    width:50%;
+    display:flex;
+    margin-left: 10px;
+}
+
+.card-bottom button {
+    font-size: 16px;
+    border-style: none;
+}
+
+.card-bottom button:hover {
+    color:white;
+    background-color:#629D09 ;
+}
+
+.card-button {
+    margin-left:30px;
+}
+
+.count-show{
+    margin-bottom:0px;
+    margin-left:10px;
+    margin-right:10px;
+}
+
+.card2 {
+    float:left;
+    width:25%;
+    margin-bottom: 15px;
+}
+
+.card3 {
+    float:left;
+    width:25%;
+    margin-bottom: 15px;
+}
+
+.card4 {
+    float:left;
+    width:25%;
+    margin-bottom: 15px;
+}
+
+.card5 {
+    float:left;
+    width:25%;
+    margin-bottom: 15px;
+}
+
+.card6 {
+    float:left;
+    width:25%;
+    margin-bottom: 15px;
+}
+
+.card7 {
+    float:left;
+    width:25%;
+    margin-bottom: 15px;
+}
+
+.card8 {
+    float:left;
+    width:25%;
+    margin-bottom: 15px;
+}
+
+.card9 {
+    float:left;
+    width:25%;
+    margin-bottom: 15px;
+}
+
+.card10 {
+    float:left;
+    width:25%;
+    margin-bottom: 15px;
+}
+
+.card11 {
+    float:left;
+    width:25%;
+    margin-bottom: 15px;
+}
+
+.card12 {
+    float:left;
+    width:25%;
+    margin-bottom: 15px;
+}

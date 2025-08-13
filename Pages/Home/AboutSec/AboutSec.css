@@ -1,0 +1,170 @@
+.about-sec {
+    float:left;
+    width:100%;
+    background-color: #F3F4F6;
+    padding:80px 0px;
+    border-bottom:1px solid lightgrey;
+}
+
+.about-company {
+    float:left;
+    width:22%;
+    text-align: left;
+    margin-left: 50px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.about-company h2 {
+    font-size:23px;
+    font-weight:700;
+    margin-bottom: 20px;
+}
+
+.phone-icon {
+    font-size: 30px;
+}
+
+.about-company p {
+    font-size:16px;
+    font-weight:400;
+    
+}
+
+.about-company p span {
+    font-size:25px;
+    font-weight:600;
+    color:#629D09;
+    padding-left: 30px;
+}
+
+.our-store {
+    float:left;
+    width:15%;
+    text-align: left;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.our-store h2{
+    font-size:23px;
+    font-weight:700;
+    margin-bottom: 20px;
+}
+
+.our-store ul{
+    display:block;
+    list-style-type:none;
+    padding-left:0px;
+}
+
+.our-store ul li{
+    font-size:16px;
+    text-decoration: none;
+    padding: 5px 0px;
+   
+}
+
+.shop-categories {
+    float:left;
+    width:15%;
+    text-align: left;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.shop-categories h2{
+    font-size:23px;
+    font-weight:700;
+    margin-bottom: 20px;
+}
+
+.shop-categories ul{
+    display:block;
+    list-style-type:none;
+    padding-left:0px;
+}
+
+.shop-categories ul li{
+    font-size:16px;
+    text-decoration: none;
+    padding: 5px 0px;
+    
+}
+
+.useful-links {
+    float:left;
+    width:15%;
+    text-align: left;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.useful-links h2{
+    font-size:23px;
+    font-weight:700;
+    margin-bottom: 20px;
+}
+
+.useful-links ul{
+    display:block;
+    list-style-type:none;
+    padding-left:0px;
+}
+
+.useful-links ul li{
+    font-size:16px;
+    text-decoration: none;
+    padding: 5px 0px;
+    
+}
+
+.our-new-letter {
+    float:left;
+    width:25%;
+    text-align: left;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.our-new-letter h2 {
+    font-size:23px;
+    font-weight:700;
+    margin-bottom: 20px;
+}
+
+.our-new-letter p {
+    font-size:16px;
+    font-weight:400;
+    
+}
+
+.email-form {
+    float:left;
+    width:100%;
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.email-form input {
+    font-size: 18px;
+    color: lightgray;
+    position: relative;
+    width:80%;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #629D09;
+}
+
+.email-form button {
+    position: absolute;
+    right: 85px;
+    bottom: 14%;
+    font-size: 16px;
+    font-weight: 700;
+    border-radius: 5px;
+    color: white;
+    background-color: #629D09;
+    border-style: none;
+    padding: 3px 8px;
+}

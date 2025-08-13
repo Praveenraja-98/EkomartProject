@@ -1,0 +1,42 @@
+.footer-top {
+    float:left;
+    width:100%;
+    background-color:  #F3F4F6;
+    padding:25px 0px;
+}
+
+.ft-left{
+    float:left;
+    width:50%;
+}
+
+.ft-left ul{
+    display:flex;
+    list-style-type:none;
+    margin: 0px;
+}
+
+.ft-left ul li {
+    font-size: 20px;
+    padding: 0px 5px;
+    color: grey;
+}
+
+.ft-right{
+    float:right;
+    width:50%;
+    display:flex;
+    align-items: center;
+    padding-left: 320px;
+}
+
+.ft-right p {
+    font-size: 18px;
+    color: grey;
+    margin-bottom:0px;
+    padding-right: 10px;
+}
+
+.ft-right img {
+    width:55%;
+}

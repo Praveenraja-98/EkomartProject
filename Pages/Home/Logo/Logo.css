@@ -1,0 +1,138 @@
+.logo-section {
+    float:left;
+    width:100%;
+    padding:10px 0px;
+    margin: 15px 0px;
+}
+
+.logo {
+    float:left;
+    width:20%;
+    text-align:left;
+}
+
+.logo img {
+   width:65%;
+   padding-left: 15px;
+}
+
+.middle-section {
+    float:left;
+    width:40%;
+}
+
+.categories {
+    float:left;
+    width:25%;
+}
+
+.categories button {
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 5px;
+    padding:15px 20px;
+    border-color:#629D23;
+    border-style: none;
+}
+
+.categories button:hover {
+    background-color: #629D23;
+    color:white;    
+}
+
+.categories i {
+    padding-right:10px;
+}
+
+.search-bar {
+    float:left;
+    width:70%;
+    margin-left: 10px;
+}
+
+.search-bar form {
+    float:left; 
+    width:100%; 
+    position:relative;
+}
+
+.search-bar input {
+    width:100%; 
+    position:relative;
+    font-size: 16px;
+    font-weight: 100;
+    border-radius: 5px;
+    padding:15px 20px;
+    border-color:#629D23;
+    border-style: none;
+    background-color: #F3F4F6;
+   
+}
+
+.search-bar input:hover {
+    border-color:#629D23;
+}
+
+.search-bar button {
+    position:absolute; 
+    right:0px; 
+    top:0%;
+    font-size: 16px;
+    font-weight: 400;
+    border-radius: 5px;
+    padding:15px 20px;
+    border-color:#629D23;
+    border-style: none;
+    color:white;  
+    background-color: #629D23;
+}
+
+.search-bar button:hover {
+    background-color:gray;
+    color:white;  
+}
+
+.search-bar i {
+    padding-left: 10px;
+}
+
+.right-section {
+    float:right;
+    width:40%;
+}
+
+.right-section ul {
+    display:flex;
+    text-decoration: none;
+    list-style-type: none;
+    margin: 0px;
+    padding-left: 100px;
+}
+
+.right-section ul li {
+    padding:0px 10px;
+}
+
+.right-section ul li button {
+    font-size:16px;
+    font-weight: 400;
+    border-radius: 5px;
+    padding:15px 20px;
+    border:1px solid #629D23;
+    background-color: white;
+    
+}
+
+.right-section ul li button:hover {
+    background-color: #629D23;
+    color:white;  
+}
+
+.right-section i {
+    padding-right:10px;
+}
+
+
+
+
+

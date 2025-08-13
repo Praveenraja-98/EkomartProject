@@ -1,0 +1,171 @@
+.discount-card-sec {
+    float:left;
+    width:100%;
+    margin: 50px 0px;
+}
+
+.discount-card1 {
+    float:left;
+    width:23%;
+    background-image: url(../../../images/01.jpg_1.jpeg);
+    padding-left: 15px;
+    padding-top: 30px;
+    height: 400px;
+    background-size: cover;
+    text-align: left;
+    border-radius: 8px;
+    margin: 0px 10px;
+    margin-left: 30px;
+}
+
+.discount-card1 button {
+    font-size: 18px;
+    font-weight: 500;
+    color: white;
+    background-color: #629D09;
+    border-radius: 5px;
+    border-style: none;
+    padding: 5px 15px;
+}
+
+.discount-card1 h2 {
+    font-size: 28px;
+    font-weight: 700;
+    margin: 25px 0px;
+}
+
+.discount-card1 h2 span {
+    font-size: 28px;
+    font-weight: 400;
+    color:#629D09;
+}
+
+.discount-card1 p {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.icon-plus {
+    color:#629D09;
+    font-size: 30px;
+}
+
+.discount-card2 {
+    float:left;
+    width:23%;
+    background-image: url(../../../images/02.jpg_1.jpeg);
+    padding-left: 15px;
+    padding-top: 30px;
+    height: 400px;
+    background-size: cover;
+    text-align: left;
+    border-radius: 8px;
+    margin: 0px 10px;
+}
+
+.discount-card2 button {
+    font-size: 18px;
+    font-weight: 500;
+    color: white;
+    background-color: #629D09;
+    border-radius: 5px;
+    border-style: none;
+    padding: 5px 15px;
+}
+
+.discount-card2 h2 {
+    font-size: 28px;
+    font-weight: 700;
+    margin: 25px 0px;
+}
+
+.discount-card2 h2 span {
+    font-size: 28px;
+    font-weight: 400;
+    color:#629D09;
+}
+
+.discount-card2 p {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.discount-card3 {
+    float:left;
+    width:23%;
+    background-image: url(../../../images/03.jpg_1.jpeg);
+    padding-left: 15px;
+    padding-top: 30px;
+    height: 400px;
+    background-size: cover;
+    text-align: left;
+    border-radius: 8px;
+    margin: 0px 10px;
+}
+
+.discount-card3 button {
+    font-size: 18px;
+    font-weight: 500;
+    color: white;
+    background-color: #629D09;
+    border-radius: 5px;
+    border-style: none;
+    padding: 5px 15px;
+}
+
+.discount-card3 h2 {
+    font-size: 28px;
+    font-weight: 700;
+    margin: 25px 0px;
+}
+
+.discount-card3 h2 span {
+    font-size: 28px;
+    font-weight: 400;
+    color:#629D09;
+}
+
+.discount-card3 p {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.discount-card4 {
+    float:left;
+    width:23%;
+    background-image: url(../../../images/04.jpg_1.jpeg);
+    padding-left: 15px;
+    padding-top: 30px;
+    height: 400px;
+    background-size: cover;
+    text-align: left;
+    border-radius: 8px;
+    margin: 0px 10px;
+}
+
+.discount-card4 button {
+    font-size: 18px;
+    font-weight: 500;
+    color: white;
+    background-color: #629D09;
+    border-radius: 5px;
+    border-style: none;
+    padding: 5px 15px;
+}
+
+.discount-card4 h2 {
+    font-size: 28px;
+    font-weight: 700;
+    margin: 25px 0px;
+}
+
+.discount-card4 h2 span {
+    font-size: 28px;
+    font-weight: 400;
+    color:#629D09;
+}
+
+.discount-card4 p {
+    font-size: 18px;
+    font-weight: 700;
+}

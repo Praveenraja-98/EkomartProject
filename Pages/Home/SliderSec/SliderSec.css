@@ -1,0 +1,38 @@
+.slider-sec {
+    float:left;
+    width:98%;
+    margin:40px 10px;
+}
+
+.slider-content{
+    float:left;
+    
+   
+}
+
+.slider-content h5{
+    color:yellow;
+    font-size: 20px;
+}
+
+.slider-content h2{
+    color:white;
+    font-size: 50px;
+    font-weight: 700;
+}
+
+.slider-content button {
+    color: white;
+    width: 15%;
+    font-size: 20px;
+    background-color: #629D09;
+    font-weight: 700;
+    border-radius: 5px;
+    padding: 10px;
+    border-style: none;
+}
+
+.slider-contelnt button:hover {
+    color:black;
+    background-color: white;
+}   
